@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "data_sha256": {
+    "Indian_pines_corrected.mat": "ec2f8808710919d566f70f0d4aa885aae1ddfd42b734aba71c5e12ca65450939",
+    "Indian_pines_gt.mat": "65c4687a8ab04f6da4789799bc3bc4f6e88bccac3ed6a2e6ae367e5e6b9e429c"
+  },
+  "raw_shape": [
+    145,
+    145,
+    200
+  ],
+  "tensor_shape": [
+    3,
+    3,
+    40
+  ],
+  "n_samples": 412,
+  "n_classes": 7,
+  "retained_original_labels": [
+    2,
+    3,
+    6,
+    10,
+    11,
+    12,
+    14
+  ],
+  "retained_class_names": [
+    "Corn-notill",
+    "Corn-mintill",
+    "Grass-trees",
+    "Soybean-notill",
+    "Soybean-mintill",
+    "Soybean-clean",
+    "Woods"
+  ],
+  "spatial_groups": 69,
+  "outer_folds": 4,
+  "inner_folds": 3,
+  "repeats": 5,
+  "guard_px": 6,
+  "min_groups": 8,
+  "mean_outer_train_before_purge": 309.0,
+  "mean_outer_train_after_purge": 217.55
+}

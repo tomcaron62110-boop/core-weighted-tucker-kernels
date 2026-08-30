@@ -1,0 +1,10 @@
+class_index,original_label,class_name,selected_patches,selected_groups,mean_patch_purity
+0,1,Asphalt,60,60,0.887037037037037
+1,2,Meadows,60,55,0.9537037037037037
+2,3,Gravel,60,16,0.9462962962962962
+3,4,Trees,60,45,0.8944444444444443
+4,5,Painted metal sheets,60,8,0.9351851851851851
+5,6,Bare Soil,60,12,0.9814814814814814
+6,7,Bitumen,60,9,0.9537037037037037
+7,8,Self-Blocking Bricks,60,32,0.8870370370370371
+8,9,Shadows,40,16,0.8972222222222221

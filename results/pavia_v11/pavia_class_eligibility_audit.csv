@@ -1,0 +1,10 @@
+original_label,class_name,candidate_patches,spatial_groups,eligible
+1,Asphalt,525,64,True
+2,Meadows,1936,55,True
+3,Gravel,175,16,True
+4,Trees,123,45,True
+5,Painted metal sheets,116,8,True
+6,Bare Soil,539,12,True
+7,Bitumen,122,9,True
+8,Self-Blocking Bricks,224,32,True
+9,Shadows,40,16,True

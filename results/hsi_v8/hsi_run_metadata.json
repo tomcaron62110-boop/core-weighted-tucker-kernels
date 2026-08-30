@@ -1,0 +1,121 @@
+{
+  "status": "PASS",
+  "data_sha256": {
+    "Indian_pines_corrected.mat": "ec2f8808710919d566f70f0d4aa885aae1ddfd42b734aba71c5e12ca65450939",
+    "Indian_pines_gt.mat": "65c4687a8ab04f6da4789799bc3bc4f6e88bccac3ed6a2e6ae367e5e6b9e429c"
+  },
+  "raw_shape": [
+    145,
+    145,
+    200
+  ],
+  "tensor_shape": [
+    3,
+    3,
+    40
+  ],
+  "n_samples": 412,
+  "n_classes": 7,
+  "retained_original_labels": [
+    2,
+    3,
+    6,
+    10,
+    11,
+    12,
+    14
+  ],
+  "retained_class_names": [
+    "Corn-notill",
+    "Corn-mintill",
+    "Grass-trees",
+    "Soybean-notill",
+    "Soybean-mintill",
+    "Soybean-clean",
+    "Woods"
+  ],
+  "spatial_groups": 69,
+  "outer_folds": 4,
+  "inner_folds": 3,
+  "repeats": 5,
+  "guard_px": 6,
+  "min_groups": 8,
+  "mean_outer_train_before_purge": 309.0,
+  "mean_outer_train_after_purge": 217.55,
+  "dataset": "Indian Pines corrected",
+  "source_bands": 200,
+  "patch_size": 3,
+  "patch_purity_threshold": 0.7777777777777778,
+  "spectral_bins": 40,
+  "spectral_binning": "deterministic adjacent-band mean; no cross-sample fitting",
+  "spatial_block_size": 15,
+  "max_per_class": 60,
+  "primary_metric": "balanced_accuracy",
+  "ranks": [
+    [
+      2,
+      2,
+      3
+    ],
+    [
+      3,
+      3,
+      5
+    ],
+    [
+      3,
+      3,
+      8
+    ]
+  ],
+  "cp_ranks": [
+    2,
+    3
+  ],
+  "method_timings": {
+    "Vector RBF": {
+      "method": "Vector RBF",
+      "candidate_count": 4,
+      "build_seconds": 0.010804484999994202,
+      "cv_seconds": 1.423269989000005
+    },
+    "Spectral RBF": {
+      "method": "Spectral RBF",
+      "candidate_count": 4,
+      "build_seconds": 0.00495295999999712,
+      "cv_seconds": 1.1587953169999992
+    },
+    "Tucker linear": {
+      "method": "Tucker linear",
+      "candidate_count": 3,
+      "build_seconds": 0.043057458999982146,
+      "cv_seconds": 1.122894231999993
+    },
+    "WSEK": {
+      "method": "WSEK",
+      "candidate_count": 27,
+      "build_seconds": 1.9733686970000122,
+      "cv_seconds": 8.622845101999985
+    },
+    "DuSK": {
+      "method": "DuSK",
+      "candidate_count": 6,
+      "build_seconds": 6.658993480999982,
+      "cv_seconds": 1.8783154089999812
+    },
+    "CW Gaussian": {
+      "method": "CW Gaussian",
+      "candidate_count": 9,
+      "build_seconds": 6.085490800000002,
+      "cv_seconds": 2.536062662000006
+    },
+    "CW Mexican Hat": {
+      "method": "CW Mexican Hat",
+      "candidate_count": 9,
+      "build_seconds": 28.42525404899999,
+      "cv_seconds": 2.4954349480000246
+    }
+  },
+  "kernel_and_cv_seconds_total": 62.43953958999995,
+  "seed": 20260828
+}

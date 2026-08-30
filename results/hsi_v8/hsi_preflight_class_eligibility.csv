@@ -1,0 +1,16 @@
+original_label,class_name,candidate_patches,spatial_groups,eligible
+1,Alfalfa,4,1,False
+2,Corn-notill,117,15,True
+3,Corn-mintill,80,9,True
+4,Corn,18,4,False
+5,Grass-pasture,34,6,False
+6,Grass-trees,60,12,True
+7,Grass-pasture-mowed,2,2,False
+8,Hay-windrowed,42,4,False
+10,Soybean-notill,83,10,True
+11,Soybean-mintill,213,22,True
+12,Soybean-clean,52,8,True
+13,Wheat,15,4,False
+14,Woods,127,16,True
+15,Buildings-Grass-Trees-Drives,33,5,False
+16,Stone-Steel-Towers,8,2,False

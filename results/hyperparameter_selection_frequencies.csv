@@ -1,0 +1,76 @@
+dataset,method,setting,outer_fold_count
+Digits 3 vs 8 (all),CW Gaussian,"rank=(2, 2);a=1.0",1
+Digits 3 vs 8 (all),CW Gaussian,"rank=(3, 3);a=0.5",3
+Digits 3 vs 8 (all),CW Gaussian,"rank=(3, 3);a=1.0",14
+Digits 3 vs 8 (all),CW Gaussian,"rank=(3, 3);a=2.0",1
+Digits 3 vs 8 (all),CW Gaussian,"rank=(4, 4);a=1.0",6
+Digits 3 vs 8 (all),CW Mexican Hat,"rank=(2, 2);a=1.0",2
+Digits 3 vs 8 (all),CW Mexican Hat,"rank=(2, 2);a=2.0",1
+Digits 3 vs 8 (all),CW Mexican Hat,"rank=(3, 3);a=1.0",2
+Digits 3 vs 8 (all),CW Mexican Hat,"rank=(3, 3);a=2.0",17
+Digits 3 vs 8 (all),CW Mexican Hat,"rank=(4, 4);a=2.0",3
+Digits 3 vs 8 (all),DuSK,CP-rank=2;g=1.0,2
+Digits 3 vs 8 (all),DuSK,CP-rank=3;g=0.5,18
+Digits 3 vs 8 (all),DuSK,CP-rank=3;g=1.0,5
+Digits 3 vs 8 (all),Tucker linear,"rank=(3, 3)",6
+Digits 3 vs 8 (all),Tucker linear,"rank=(4, 4)",19
+Digits 3 vs 8 (all),Vector RBF,gamma=0.1,1
+Digits 3 vs 8 (all),Vector RBF,gamma=0.5,15
+Digits 3 vs 8 (all),Vector RBF,gamma=2.0,9
+Digits 3 vs 8 (all),WSEK,"rank=(2, 2);p=0.5;g=0.5",4
+Digits 3 vs 8 (all),WSEK,"rank=(2, 2);p=0;g=0.5",1
+Digits 3 vs 8 (all),WSEK,"rank=(2, 2);p=1;g=0.5",1
+Digits 3 vs 8 (all),WSEK,"rank=(3, 3);p=0.5;g=0.5",4
+Digits 3 vs 8 (all),WSEK,"rank=(3, 3);p=0.5;g=1.0",1
+Digits 3 vs 8 (all),WSEK,"rank=(3, 3);p=0;g=0.5",4
+Digits 3 vs 8 (all),WSEK,"rank=(3, 3);p=1;g=0.5",1
+Digits 3 vs 8 (all),WSEK,"rank=(4, 4);p=0.5;g=0.5",2
+Digits 3 vs 8 (all),WSEK,"rank=(4, 4);p=0;g=0.5",3
+Digits 3 vs 8 (all),WSEK,"rank=(4, 4);p=1;g=0.5",4
+LFW face vs non-face,CW Gaussian,"rank=(2, 2);a=0.5",1
+LFW face vs non-face,CW Gaussian,"rank=(2, 2);a=1.0",4
+LFW face vs non-face,CW Gaussian,"rank=(3, 3);a=0.5",4
+LFW face vs non-face,CW Gaussian,"rank=(3, 3);a=1.0",5
+LFW face vs non-face,CW Gaussian,"rank=(3, 3);a=2.0",1
+LFW face vs non-face,CW Gaussian,"rank=(4, 4);a=1.0",10
+LFW face vs non-face,CW Mexican Hat,"rank=(2, 2);a=1.0",1
+LFW face vs non-face,CW Mexican Hat,"rank=(2, 2);a=2.0",3
+LFW face vs non-face,CW Mexican Hat,"rank=(3, 3);a=1.0",5
+LFW face vs non-face,CW Mexican Hat,"rank=(3, 3);a=2.0",5
+LFW face vs non-face,CW Mexican Hat,"rank=(4, 4);a=2.0",11
+LFW face vs non-face,DuSK,CP-rank=2;g=0.5,1
+LFW face vs non-face,DuSK,CP-rank=3;g=0.5,21
+LFW face vs non-face,DuSK,CP-rank=3;g=1.0,3
+LFW face vs non-face,Tucker linear,"rank=(3, 3)",12
+LFW face vs non-face,Tucker linear,"rank=(4, 4)",13
+LFW face vs non-face,Vector RBF,gamma=0.1,10
+LFW face vs non-face,Vector RBF,gamma=0.5,10
+LFW face vs non-face,Vector RBF,gamma=2.0,5
+LFW face vs non-face,WSEK,"rank=(3, 3);p=0.5;g=0.5",2
+LFW face vs non-face,WSEK,"rank=(3, 3);p=1;g=0.5",1
+LFW face vs non-face,WSEK,"rank=(4, 4);p=0.5;g=0.5",20
+LFW face vs non-face,WSEK,"rank=(4, 4);p=1;g=0.5",2
+Stereo near vs far RGB patches,CW Gaussian,"rank=(2, 2, 2);a=0.5",1
+Stereo near vs far RGB patches,CW Gaussian,"rank=(2, 2, 2);a=1.0",3
+Stereo near vs far RGB patches,CW Gaussian,"rank=(2, 2, 2);a=2.0",16
+Stereo near vs far RGB patches,CW Gaussian,"rank=(3, 3, 2);a=0.5",1
+Stereo near vs far RGB patches,CW Gaussian,"rank=(3, 3, 2);a=1.0",2
+Stereo near vs far RGB patches,CW Gaussian,"rank=(3, 3, 2);a=2.0",2
+Stereo near vs far RGB patches,CW Mexican Hat,"rank=(2, 2, 2);a=0.5",1
+Stereo near vs far RGB patches,CW Mexican Hat,"rank=(2, 2, 2);a=2.0",14
+Stereo near vs far RGB patches,CW Mexican Hat,"rank=(3, 3, 2);a=1.0",1
+Stereo near vs far RGB patches,CW Mexican Hat,"rank=(3, 3, 2);a=2.0",9
+Stereo near vs far RGB patches,DuSK,CP-rank=2;g=1.0,2
+Stereo near vs far RGB patches,DuSK,CP-rank=3;g=0.5,18
+Stereo near vs far RGB patches,DuSK,CP-rank=3;g=1.0,5
+Stereo near vs far RGB patches,Tucker linear,"rank=(2, 2, 2)",16
+Stereo near vs far RGB patches,Tucker linear,"rank=(3, 3, 2)",9
+Stereo near vs far RGB patches,Vector RBF,gamma=0.5,5
+Stereo near vs far RGB patches,Vector RBF,gamma=2.0,15
+Stereo near vs far RGB patches,Vector RBF,gamma=8.0,5
+Stereo near vs far RGB patches,WSEK,"rank=(2, 2, 2);p=0;g=1.0",1
+Stereo near vs far RGB patches,WSEK,"rank=(2, 2, 2);p=1;g=0.5",4
+Stereo near vs far RGB patches,WSEK,"rank=(3, 3, 2);p=0.3333;g=0.5",15
+Stereo near vs far RGB patches,WSEK,"rank=(3, 3, 2);p=0;g=1.0",1
+Stereo near vs far RGB patches,WSEK,"rank=(3, 3, 2);p=1;g=0.5",3
+Stereo near vs far RGB patches,WSEK,"rank=(3, 3, 2);p=1;g=2.0",1

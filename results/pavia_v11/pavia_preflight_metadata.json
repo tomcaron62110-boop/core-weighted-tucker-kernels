@@ -1,0 +1,51 @@
+{
+  "dataset": "Pavia University",
+  "raw_shape": [
+    610,
+    340,
+    103
+  ],
+  "tensor_shape": [
+    3,
+    3,
+    40
+  ],
+  "n_samples": 520,
+  "n_classes": 9,
+  "retained_original_labels": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "retained_class_names": [
+    "Asphalt",
+    "Meadows",
+    "Gravel",
+    "Trees",
+    "Painted metal sheets",
+    "Bare Soil",
+    "Bitumen",
+    "Self-Blocking Bricks",
+    "Shadows"
+  ],
+  "patch_size": 3,
+  "purity": 0.7777777777777778,
+  "spectral_bins": 40,
+  "block_size": 30,
+  "guard_px": 6,
+  "max_per_class": 60,
+  "outer_folds": 4,
+  "inner_folds": 3,
+  "repeats": 5,
+  "data_sha256": {
+    "PaviaU.mat": "28447fa87f7a5797845e9a189c0da85e23b1d06a4ba7361e5ff44efbf834d2fb",
+    "PaviaU_gt.mat": "23f6a426928f9b32984adffe659e29f554f9fb6c93b5a107528d308d5087a829"
+  },
+  "seed": 20260828
+}

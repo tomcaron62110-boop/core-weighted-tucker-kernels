@@ -1,0 +1,11 @@
+{
+  "hosvd_tied_basis_max_abs_difference": 2.220446049250313e-16,
+  "hosvd_tied_projector_max_abs_difference": 1.1102230246251565e-16,
+  "ksttm_fullrank_reconstruction_relerr_X": 5.879406348367829e-16,
+  "ksttm_fullrank_reconstruction_relerr_Y": 7.497030209456394e-16,
+  "ksttm_linear_prod_abs_error_vs_frobenius": 8.881784197001252e-15,
+  "ksttm_linear_prod_rel_error_vs_frobenius": 1.06832593366815e-15,
+  "ksttm_gaussian_prod_min_eigenvalue": 0.08277540982596726,
+  "ksttm_gaussian_sum_min_eigenvalue": 0.011660015601512924,
+  "seed": 20260829
+}

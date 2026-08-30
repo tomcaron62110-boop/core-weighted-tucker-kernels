@@ -1,0 +1,8 @@
+{
+  "pavia_data_sha256": "28447fa87f7a5797845e9a189c0da85e23b1d06a4ba7361e5ff44efbf834d2fb",
+  "pavia_gt_sha256": "23f6a426928f9b32984adffe659e29f554f9fb6c93b5a107528d308d5087a829",
+  "mexhat_streaming_vs_direct_max_abs_error": 3.469446951953614e-17,
+  "pavia_n_samples": 520,
+  "pavia_n_classes": 9,
+  "seed": 20260830
+}

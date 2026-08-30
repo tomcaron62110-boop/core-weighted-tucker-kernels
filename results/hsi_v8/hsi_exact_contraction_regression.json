@@ -1,0 +1,53 @@
+{
+  "purpose": "Verify sequential HSI contraction is algebraically identical to the original five-operand einsum implementation.",
+  "checks": [
+    {
+      "rank": [
+        2,
+        2,
+        3
+      ],
+      "kernel": "gaussian",
+      "a": 1.0,
+      "n": 20,
+      "max_abs_difference": 2.6645352591003757e-15,
+      "frobenius_difference": 1.4197838327972913e-14
+    },
+    {
+      "rank": [
+        2,
+        2,
+        3
+      ],
+      "kernel": "mexhat",
+      "a": 1.0,
+      "n": 20,
+      "max_abs_difference": 1.5543122344752192e-15,
+      "frobenius_difference": 1.001787893149471e-14
+    },
+    {
+      "rank": [
+        3,
+        3,
+        5
+      ],
+      "kernel": "gaussian",
+      "a": 1.0,
+      "n": 20,
+      "max_abs_difference": 9.658940314238862e-15,
+      "frobenius_difference": 5.462861389742903e-14
+    },
+    {
+      "rank": [
+        3,
+        3,
+        5
+      ],
+      "kernel": "mexhat",
+      "a": 1.0,
+      "n": 20,
+      "max_abs_difference": 7.327471962526033e-15,
+      "frobenius_difference": 5.3083987802939284e-14
+    }
+  ]
+}

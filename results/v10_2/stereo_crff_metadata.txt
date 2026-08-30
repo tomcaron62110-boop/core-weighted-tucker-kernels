@@ -1,0 +1,6 @@
+n=316
+groups=59
+rank=(3, 3, 2)
+a=1.0
+kind=mexhat
+hosvd_seconds=0.08396199300000262

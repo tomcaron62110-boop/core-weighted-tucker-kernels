@@ -1,0 +1,2 @@
+guard_px,stage,method,reason
+9,inner/cv,Vector RBF,Could not construct valid inner spatial folds after 100 attempts.

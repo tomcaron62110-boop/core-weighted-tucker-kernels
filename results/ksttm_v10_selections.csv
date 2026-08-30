@@ -1,0 +1,76 @@
+dataset,method,repeat,fold,setting,C,inner_balacc
+Digits 3 vs 8 (all),K-STTM,0,0,"rank=(4,);scheme=prod;sigma=1.0",1.0,0.9793762363101269
+Digits 3 vs 8 (all),K-STTM,0,1,"rank=(4,);scheme=prod;sigma=0.5",1.0,0.9823339411311857
+Digits 3 vs 8 (all),K-STTM,0,2,"rank=(4,);scheme=prod;sigma=0.5",1.0,0.9825589810392241
+Digits 3 vs 8 (all),K-STTM,0,3,"rank=(3,);scheme=prod;sigma=0.5",10.0,0.9789263531499556
+Digits 3 vs 8 (all),K-STTM,0,4,"rank=(3,);scheme=prod;sigma=1.0",10.0,0.9897959183673469
+Digits 3 vs 8 (all),K-STTM,1,0,"rank=(3,);scheme=prod;sigma=1.0",10.0,0.9827005077393277
+Digits 3 vs 8 (all),K-STTM,1,1,"rank=(3,);scheme=prod;sigma=0.5",1.0,0.9894293517592051
+Digits 3 vs 8 (all),K-STTM,1,2,"rank=(4,);scheme=prod;sigma=0.5",1.0,0.9894293517592049
+Digits 3 vs 8 (all),K-STTM,1,3,"rank=(4,);scheme=prod;sigma=0.5",10.0,0.9790034422649726
+Digits 3 vs 8 (all),K-STTM,1,4,"rank=(3,);scheme=prod;sigma=0.5",10.0,0.9929754510499853
+Digits 3 vs 8 (all),K-STTM,2,0,"rank=(2,);scheme=prod;sigma=1.0",10.0,0.9720620132110814
+Digits 3 vs 8 (all),K-STTM,2,1,"rank=(3,);scheme=prod;sigma=0.5",10.0,0.9928307123034227
+Digits 3 vs 8 (all),K-STTM,2,2,"rank=(4,);scheme=prod;sigma=1.0",10.0,0.9861727299615498
+Digits 3 vs 8 (all),K-STTM,2,3,"rank=(3,);scheme=prod;sigma=1.0",10.0,0.9793023592415689
+Digits 3 vs 8 (all),K-STTM,2,4,"rank=(3,);scheme=prod;sigma=1.0",10.0,0.9862498190765668
+Digits 3 vs 8 (all),K-STTM,3,0,"rank=(3,);scheme=prod;sigma=0.5",10.0,0.9857353016754034
+Digits 3 vs 8 (all),K-STTM,3,1,"rank=(4,);scheme=prod;sigma=0.5",10.0,0.9793700088731144
+Digits 3 vs 8 (all),K-STTM,3,2,"rank=(4,);scheme=prod;sigma=0.5",10.0,0.989506440874222
+Digits 3 vs 8 (all),K-STTM,3,3,"rank=(3,);scheme=prod;sigma=1.0",10.0,0.9827713694173322
+Digits 3 vs 8 (all),K-STTM,3,4,"rank=(2,);scheme=prod;sigma=0.5",10.0,0.9751584259975962
+Digits 3 vs 8 (all),K-STTM,4,0,"rank=(3,);scheme=prod;sigma=1.0",10.0,0.989503228827763
+Digits 3 vs 8 (all),K-STTM,4,1,"rank=(3,);scheme=prod;sigma=0.5",10.0,0.9929078014184398
+Digits 3 vs 8 (all),K-STTM,4,2,"rank=(4,);scheme=prod;sigma=1.0",10.0,0.9862528344671202
+Digits 3 vs 8 (all),K-STTM,4,3,"rank=(3,);scheme=prod;sigma=0.5",10.0,0.989506440874222
+Digits 3 vs 8 (all),K-STTM,4,4,"rank=(2,);scheme=prod;sigma=0.5",10.0,0.9785597865418137
+LFW face vs non-face,K-STTM,0,0,"rank=(4,);scheme=prod;sigma=1.0",10.0,0.9501424501424501
+LFW face vs non-face,K-STTM,0,1,"rank=(4,);scheme=prod;sigma=0.5",10.0,0.9629629629629629
+LFW face vs non-face,K-STTM,0,2,"rank=(3,);scheme=prod;sigma=0.5",10.0,0.9434947768281101
+LFW face vs non-face,K-STTM,0,3,"rank=(3,);scheme=prod;sigma=0.5",1.0,0.956315289648623
+LFW face vs non-face,K-STTM,0,4,"rank=(3,);scheme=prod;sigma=1.0",10.0,0.9627255460588794
+LFW face vs non-face,K-STTM,1,0,"rank=(4,);scheme=prod;sigma=1.0",10.0,0.9506172839506172
+LFW face vs non-face,K-STTM,1,1,"rank=(4,);scheme=prod;sigma=1.0",10.0,0.9311490978157645
+LFW face vs non-face,K-STTM,1,2,"rank=(3,);scheme=prod;sigma=0.5",1.0,0.9627255460588794
+LFW face vs non-face,K-STTM,1,3,"rank=(4,);scheme=sum;sigma=0.5",10.0,0.9437321937321936
+LFW face vs non-face,K-STTM,1,4,"rank=(3,);scheme=prod;sigma=1.0",10.0,0.9876543209876543
+LFW face vs non-face,K-STTM,2,0,"rank=(3,);scheme=prod;sigma=0.5",1.0,0.9686609686609686
+LFW face vs non-face,K-STTM,2,1,"rank=(3,);scheme=prod;sigma=0.5",1.0,0.9439696106362773
+LFW face vs non-face,K-STTM,2,2,"rank=(2,);scheme=prod;sigma=1.0",10.0,0.9377967711301044
+LFW face vs non-face,K-STTM,2,3,"rank=(3,);scheme=prod;sigma=0.5",10.0,0.9627255460588794
+LFW face vs non-face,K-STTM,2,4,"rank=(4,);scheme=sum;sigma=0.5",10.0,0.9753086419753085
+LFW face vs non-face,K-STTM,3,0,"rank=(3,);scheme=prod;sigma=0.5",1.0,0.9311490978157645
+LFW face vs non-face,K-STTM,3,1,"rank=(4,);scheme=prod;sigma=1.0",10.0,0.9688983855650521
+LFW face vs non-face,K-STTM,3,2,"rank=(4,);scheme=prod;sigma=1.0",10.0,0.9627255460588794
+LFW face vs non-face,K-STTM,3,3,"rank=(4,);scheme=prod;sigma=0.5",1.0,0.949667616334283
+LFW face vs non-face,K-STTM,3,4,"rank=(3,);scheme=prod;sigma=0.5",1.0,0.9432573599240266
+LFW face vs non-face,K-STTM,4,0,"rank=(3,);scheme=prod;sigma=1.0",10.0,0.9627255460588794
+LFW face vs non-face,K-STTM,4,1,"rank=(3,);scheme=prod;sigma=1.0",10.0,0.9256885090218424
+LFW face vs non-face,K-STTM,4,2,"rank=(4,);scheme=prod;sigma=0.5",10.0,0.9629629629629631
+LFW face vs non-face,K-STTM,4,3,"rank=(4,);scheme=prod;sigma=0.5",10.0,0.9491927825261159
+LFW face vs non-face,K-STTM,4,4,"rank=(2,);scheme=prod;sigma=0.5",1.0,0.9620132953466287
+Stereo near vs far RGB patches,K-STTM,0,0,"rank=(3, 3);scheme=sum;sigma=0.5",10.0,0.7113325950535253
+Stereo near vs far RGB patches,K-STTM,0,1,"rank=(2, 2);scheme=prod;sigma=0.5",10.0,0.7023809523809524
+Stereo near vs far RGB patches,K-STTM,0,2,"rank=(2, 2);scheme=sum;sigma=0.5",10.0,0.6843853820598006
+Stereo near vs far RGB patches,K-STTM,0,3,"rank=(3, 3);scheme=sum;sigma=0.5",10.0,0.699475101063303
+Stereo near vs far RGB patches,K-STTM,0,4,"rank=(2, 2);scheme=sum;sigma=0.5",10.0,0.753596863211157
+Stereo near vs far RGB patches,K-STTM,1,0,"rank=(3, 3);scheme=sum;sigma=0.5",10.0,0.603480719192574
+Stereo near vs far RGB patches,K-STTM,1,1,"rank=(3, 3);scheme=sum;sigma=0.5",10.0,0.6634479467718265
+Stereo near vs far RGB patches,K-STTM,1,2,"rank=(2, 2);scheme=sum;sigma=0.5",10.0,0.7502365441957047
+Stereo near vs far RGB patches,K-STTM,1,3,"rank=(3, 3);scheme=prod;sigma=0.5",10.0,0.6638666054434631
+Stereo near vs far RGB patches,K-STTM,1,4,"rank=(2, 2);scheme=prod;sigma=0.5",1.0,0.6954595791805094
+Stereo near vs far RGB patches,K-STTM,2,0,"rank=(3, 3);scheme=sum;sigma=0.5",10.0,0.6726134204863644
+Stereo near vs far RGB patches,K-STTM,2,1,"rank=(3, 3);scheme=prod;sigma=0.5",1.0,0.6471022517534145
+Stereo near vs far RGB patches,K-STTM,2,2,"rank=(3, 3);scheme=sum;sigma=0.5",10.0,0.798265042451089
+Stereo near vs far RGB patches,K-STTM,2,3,"rank=(3, 3);scheme=sum;sigma=0.5",10.0,0.6718315559778976
+Stereo near vs far RGB patches,K-STTM,2,4,"rank=(3, 3);scheme=sum;sigma=0.5",10.0,0.7604282022886674
+Stereo near vs far RGB patches,K-STTM,3,0,"rank=(3, 3);scheme=prod;sigma=0.5",10.0,0.6925492261567134
+Stereo near vs far RGB patches,K-STTM,3,1,"rank=(3, 3);scheme=sum;sigma=0.5",10.0,0.6636212624584718
+Stereo near vs far RGB patches,K-STTM,3,2,"rank=(2, 2);scheme=sum;sigma=0.5",10.0,0.7748246585455888
+Stereo near vs far RGB patches,K-STTM,3,3,"rank=(2, 2);scheme=sum;sigma=1.0",10.0,0.7198565756421683
+Stereo near vs far RGB patches,K-STTM,3,4,"rank=(2, 2);scheme=sum;sigma=0.5",10.0,0.7498581962563812
+Stereo near vs far RGB patches,K-STTM,4,0,"rank=(3, 3);scheme=sum;sigma=0.5",10.0,0.6071428571428571
+Stereo near vs far RGB patches,K-STTM,4,1,"rank=(3, 3);scheme=prod;sigma=0.5",1.0,0.6709365349467449
+Stereo near vs far RGB patches,K-STTM,4,2,"rank=(3, 3);scheme=sum;sigma=0.5",10.0,0.7429863418235513
+Stereo near vs far RGB patches,K-STTM,4,3,"rank=(3, 3);scheme=sum;sigma=0.5",10.0,0.7033960871170173
+Stereo near vs far RGB patches,K-STTM,4,4,"rank=(2, 2);scheme=sum;sigma=1.0",10.0,0.6967515688445921

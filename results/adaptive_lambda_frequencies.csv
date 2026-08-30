@@ -1,0 +1,13 @@
+dataset,lam,outer_fold_count
+Digits 3 vs 8 (all),0.0,7
+Digits 3 vs 8 (all),0.25,5
+Digits 3 vs 8 (all),0.5,10
+Digits 3 vs 8 (all),0.75,1
+Digits 3 vs 8 (all),1.0,2
+LFW face vs non-face,0.0,11
+LFW face vs non-face,0.25,8
+LFW face vs non-face,0.5,5
+LFW face vs non-face,0.75,1
+Stereo near vs far RGB patches,0.0,21
+Stereo near vs far RGB patches,0.25,3
+Stereo near vs far RGB patches,0.5,1

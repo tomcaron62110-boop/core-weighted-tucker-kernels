@@ -1,0 +1,28 @@
+{
+  "synthetic": {
+    "n_generators": 20,
+    "rank": [
+      3,
+      3,
+      2
+    ],
+    "base_kernel": "mexhat",
+    "a": 1.0,
+    "C": 1.0
+  },
+  "hsi": {
+    "rank": [
+      3,
+      3,
+      5
+    ],
+    "base_kernels": [
+      "gaussian",
+      "mexhat"
+    ],
+    "a": 1.0,
+    "C": 1.0,
+    "guard_px": 6,
+    "note": "same outer spatial folds as main scene protocols"
+  }
+}
