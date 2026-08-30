@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code or result package, please cite the accompanying manuscript and this archived software record."
+title: "Core-Weighted Tucker Kernels for Scalable Tensor Classification - Reproducibility Package"
+type: software
+authors:
+  - family-names: Wang
+    given-names: Yanjie
+  - family-names: Yang
+    given-names: Shun
+version: 1.0.0
+date-released: 2026-08-30
+keywords:
+  - tensor classification
+  - Tucker decomposition
+  - kernel methods
+  - random Fourier features
+  - hyperspectral imaging
+  - support tensor machine
+abstract: >-
+  Reproducibility package for a signed core-weighted Tucker-kernel framework,
+  including exact tensor contractions, coupled random features, leakage-controlled
+  hyperspectral evaluations, core-weight ablations, and scalability experiments.

@@ -1,0 +1,19 @@
+{
+  "title": "Core-Weighted Tucker Kernels for Scalable Tensor Classification - Reproducibility Package",
+  "upload_type": "software",
+  "description": "Code, machine-readable results, audit outputs, and numerical regression tests accompanying the manuscript on signed core-weighted Tucker kernels for scalable tensor classification.",
+  "creators": [
+    {"name": "Wang, Yanjie"},
+    {"name": "Yang, Shun"}
+  ],
+  "keywords": [
+    "tensor classification",
+    "Tucker decomposition",
+    "kernel methods",
+    "random Fourier features",
+    "hyperspectral imaging",
+    "support tensor machine"
+  ],
+  "related_identifiers": [],
+  "notes": "Raw third-party benchmark data are not redistributed. See DATA_SOURCES.md for official sources and SHA256 hashes."
+}

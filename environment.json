@@ -1,0 +1,12 @@
+{
+  "python": "3.13.5",
+  "platform": "Linux-6.18.35-x86_64-with-glibc2.41",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "pandas": "2.2.3",
+  "scikit_learn": "1.8.0",
+  "scikit_image": "0.26.0",
+  "random_seed": 20260828,
+  "matplotlib": "3.10.8",
+  "hsi_protocol": "Indian Pines and Pavia University: non-overlapping spatial-spectral patches with spatial-group nested CV and guard-band purge"
+}
